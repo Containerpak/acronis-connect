@@ -4,7 +4,7 @@
   "name": "Acronis Connect Client",
   "description": "Manage remote connections, credentials, screens and file transfers.",
   "version": "1.1-25041",
-  "image": "ghcr.io/containerpak/acronis-connect@sha256:d913a7dca499ef5ff5bb9114f7595e5d4a1153291db994f9fe0eccd221936797",
+  "image": "ghcr.io/containerpak/acronis-connect@sha256:c47f1dd1b1f5ad2ff8776197f5132c3fea6d467f56addaf21c662a36abcd4242",
   "runtime_sources": [
     {
       "name": "acronisconnectclient-1.1-25041.x86_64.deb",
